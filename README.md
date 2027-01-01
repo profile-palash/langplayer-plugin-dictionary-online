@@ -51,3 +51,10 @@ python3 make_release.py
 
 MIT — see `LICENSE`. Definitions come from dictionaryapi.dev and
 Wiktionary (CC BY-SA); this add-on only asks and shows them.
+
+## Add-on contract
+
+`plugin.json` declares this add-on's category, capabilities,
+languages/hosts, sign-in needs, setup and settings schema version 2
+for LangPlayer's pluggable add-on core. The older fields stay, so
+LangPlayer 0.1.16 keeps working with it.
