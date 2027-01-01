@@ -1,22 +1,38 @@
 {
-    "apiVersion": 1,
-    "author": "Palash",
-    "entry": {
-        "file": "main.py",
-        "type": "python"
-    },
-    "help": "Look up a word online. The word you click is sent to the online dictionary.",
-    "homepage": "https://github.com/profile-palash/langplayer-plugin-dictionary-online",
-    "hosts": [],
-    "id": "org.langplayer.dictionary.online",
-    "languages": [
-        "*"
-    ],
-    "name": "Online dictionary",
-    "permissions": [
-        "network"
-    ],
-    "type": "dictionary",
-    "updateUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-dictionary-online/main/latest.json",
-    "version": "1.0.0"
+  "acceptsNativeLanguage": true,
+  "aliases": [],
+  "apiVersion": 1,
+  "authCapability": {
+    "type": "none",
+    "userKey": false
+  },
+  "author": "Palash",
+  "capabilities": [
+    "dictionary-lookup",
+    "online"
+  ],
+  "category": "Dictionary",
+  "entry": {
+    "file": "main.py",
+    "type": "python"
+  },
+  "help": "Look up a word online. The word you click is sent to the online dictionary.",
+  "homepage": "https://github.com/profile-palash/langplayer-plugin-dictionary-online",
+  "hosts": [],
+  "id": "org.langplayer.dictionary.online",
+  "languages": [
+    "*"
+  ],
+  "manifestVersion": 2,
+  "name": "Online dictionary",
+  "permissions": [
+    "network"
+  ],
+  "replaces": [],
+  "settings": [],
+  "settingsSchemaVersion": 2,
+  "setup": true,
+  "type": "dictionary",
+  "updateUrl": "https://raw.githubusercontent.com/profile-palash/langplayer-plugin-dictionary-online/main/latest.json",
+  "version": "1.0.1"
 }

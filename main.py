@@ -38,7 +38,7 @@ import urllib.request
 
 DICTIONARY_BASE = "https://api.dictionaryapi.dev/api/v2/entries/en"
 WIKTIONARY_BASE = "https://en.wiktionary.org/api/rest_v1/page/definition"
-USER_AGENT = "LangPlayer online dictionary add-on v1.0.0"
+USER_AGENT = "LangPlayer online dictionary add-on v1.0.1"
 TIMEOUT_SECONDS = 10
 MAX_WORD_CHARS = 100
 MAX_RESPONSE_BYTES = 1024 * 1024
